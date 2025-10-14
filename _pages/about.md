@@ -64,7 +64,7 @@ Rui Chen, Zehuan Wu, <b>Yichen Liu</b>, Yuxin Guo, Jingcheng Ni, Haifeng Xia, Si
 <div class="bdtext">
 <h6>MaskGWM: A Generalizable Driving World Model with Video Mask Reconstruction</h6>
 <font size="3" >
-Jingcheng Ni, Yuxin Guo, Yichen Liu, Rui Chen, Lewei Lu, Zehuan Wu <br>
+Jingcheng Ni, Yuxin Guo, <b>Yichen Liu </b>, Rui Chen, Lewei Lu, Zehuan Wu <br>
 <i> IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025 </i> <br>
 <a href="https://arxiv.org/abs/2502.11663">[paper]</a> <a href="https://github.com/SenseTime-FVG/OpenDWM">[Project]</a>
 </font>
@@ -78,11 +78,10 @@ Jingcheng Ni, Yuxin Guo, Yichen Liu, Rui Chen, Lewei Lu, Zehuan Wu <br>
 <div class="bdtext">
 <h6>SANeRF-HQ: Segment Anything for NeRF in High Quality</h6>
 <font size="3" >
-<b>Yichen Liu </b>*, 
-<a href="https://zymk9.github.io/">Benran Hu</a>*,  
+<b>Yichen Liu </b>, 
+<a href="https://zymk9.github.io/">Benran Hu</a>,  
 <a href="https://yuwingtai.github.io/">Yu-Wing Tai</a>, 
 <a href="http://www.cs.ust.hk/~cktang/">Chi-Keung Tang</a> <br>
-<i>* indicates equal contribution </i><br>
 <i> IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024 </i> <br>
 <a href="https://arxiv.org/abs/2312.01531">[paper]</a> <a href="https://lyclyc52.github.io/SANeRF-HQ/">[Project]</a>
 </font>
