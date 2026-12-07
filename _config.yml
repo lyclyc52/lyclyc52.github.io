@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yichen Liu"
 title_separator          : "-"
 name                     : &name "Yichen Liu"
-description              : &description "Yichen's webpaee"
+description              : &description "Yichen Liu's homepage"
 url                      : "https://lyclyc52.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lyclyc52/lyclyc52.github.io"
@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Yichen Liu"
   avatar           : "profile.jpg"
-  bio              : "AI researcher in Computer Vision"
-  location         : "Hong Kong"
-  employer         :
+  bio              : "Algorithm Researcher @ SenseTime. LLM Agents, Multimodal Generation, 3D Vision."
+  location         : "Hong Kong / Shenzhen"
+  employer         : "SenseTime"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=awQjPegAAAAJ&hl=en"
   email            : "lyichen799@gmail.com"
@@ -316,4 +316,7 @@ pub_img:
   sanerf_hq: /images/paper_images/sanerf_hq.gif
   unimlvg: /images/paper_images/unimlvg.png
   maskgwm: /images/paper_images/maskgwm.png
+  webrelay: /images/paper_images/webrelay.png
+  blenderforge: /images/paper_images/blenderforge.png
+  cvd_storm: /images/paper_images/cvd_storm_depth.gif
 
